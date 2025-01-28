@@ -39,7 +39,37 @@ access_log /var/log/nginx/portfolio_access.log;
 ## Setup
 
 ### Client
+#### Requirements
+- [Node.js](https://nodejs.org/en/download)
+- [nvm](https://github.com/nvm-sh/nvm)
+
+Install required dependencies
+
+```
+npm install
+```
+
+Run client-server (port: 8080)
+
+```
+npm run dev
+```
 
 ### Server
+#### Requirements
+- [Composer](https://getcomposer.org/download/)
+- [Symfony](https://symfony.com/download)
+
+Install required dependencies
+
+```
+composer install
+```
+
+If developing run symfony-server (port: 8000)
+
+```
+symfony server:start
+```
 
 
