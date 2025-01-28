@@ -10,5 +10,17 @@
 - Vite prefixed ENV vars are compiled into the dist folder
 
 ### Server
+- Tech Stack: Symfony PHP and Doctrine for ORM
+- Server runs on an EC2 instance with installed PHP, Nginx, and Composer.
+- Github action sets up the env file and copies current repo plus env to prod EC2
+- We then run composer install
+- We have a security group on the EC2 side that exposes port 80 and 443 to http traffic
+- Nginx root is pointing to public symfony folder and reroutes traffic to php fpm
+- Any nginx errors are logged here:
+```
+error_log /var/log/nginx/portfolio_error.log;
+access_log /var/log/nginx/portfolio_access.log;
+```
+
 
 
