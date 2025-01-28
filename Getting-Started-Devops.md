@@ -22,5 +22,24 @@ error_log /var/log/nginx/portfolio_error.log;
 access_log /var/log/nginx/portfolio_access.log;
 ```
 
+## Deployment
+
+### Client
+1. Create pull request
+2. Review code
+3. Merge to main branch
+4. Github action runs and pushes to vercel
+
+### Server
+1. Create pull request
+2. Review code
+3. Merge to main branch
+4. Github action runs and pushes to prod EC2
+
+## Setup
+
+### Client
+
+### Server
 
 
